@@ -1,7 +1,7 @@
 SDK_PATH = $(shell xcrun --show-sdk-path)
 
 CC = /opt/homebrew/opt/llvm/bin/clang++
-CFLAGS = -Wall -Wextra -std=c++17 -fsanitize=address -isysroot $(SDK_PATH) -MMD -MP
+CFLAGS = -Wall -Wextra -std=c++17 -fsanitize=address -isysroot $(SDK_PATH) -MMD -MP -O2
 SOURCES = main.cpp
 OBJECTS = $(SOURCES:.cpp=.o)
 EXECUTABLE = vector_app
